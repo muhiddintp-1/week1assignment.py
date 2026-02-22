@@ -1,0 +1,5 @@
+print("I like blue")
+print("I am responsible")
+print("I wear classic")
+print("I like an Iphone")
+print("I like hanging out with my friends")
